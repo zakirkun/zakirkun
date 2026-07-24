@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Zakir 👋</h1>
 
 <p align="center">
-  <b>Backend & Security Engineer · Building AI Agents for Offensive Security</b>
+  <b>Software Engineer · Backend Systems · Open Source Enthusiast</b>
 </p>
 
 <p align="center">
@@ -15,20 +15,23 @@
 
 ## 🧑‍💻 About Me
 
-- 🔭 Building **AI-powered penetration testing & AppSec tooling** — agents that hack (ethically)
-- ⚙️ Backend engineer — Go, Python, TypeScript, PHP
-- 🛡️ Focus areas: offensive security, SAST, security automation
+- ⚙️ Software engineer working across **backend systems, distributed services, and developer tooling**
+- 💻 Daily drivers: Go, Python, TypeScript, PHP
+- 🌱 Interested in system design, automation, AI/LLM integration, and application security
+- 🧩 Maintainer of several open-source projects — I build things and share them
 - 🌏 Based in Indonesia · Active in [@GNUWeeb](https://github.com/GNUWeeb), [@tegal1337](https://github.com/tegal1337), and [@devoverid](https://github.com/devoverid)
 - 📫 Reach me: [coderzakir44@gmail.com](mailto:coderzakir44@gmail.com) · [zakir@gnuweeb.org](mailto:zakir@gnuweeb.org)
 
-## 🚀 Featured Projects
+## 🚀 Open Source Highlights
+
+A few projects from my public work — see [all repositories](https://github.com/zakirkun?tab=repositories) for more.
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**guardian-cli**](https://github.com/zakirkun/guardian-cli) ⭐ 1.4k | AI-powered pentest automation CLI — orchestrates step-by-step pentesting workflows with Gemini + LangChain | Python |
-| [**deep-eye**](https://github.com/zakirkun/deep-eye) ⭐ 1.4k | AI-driven vulnerability scanner supporting multiple AI providers (OpenAI, Claude, Grok, Ollama) | Python |
-| [**saber-ai**](https://github.com/zakirkun/saber-ai) | Autonomous AI pentesting & security automation platform | Python |
-| [**ice-tea**](https://github.com/zakirkun/ice-tea) | AI-powered Static Application Security Testing (SAST) engine | Go |
+| [**guardian-cli**](https://github.com/zakirkun/guardian-cli) ⭐ 1.4k | CLI automation tool orchestrating step-by-step workflows with LLM integration (Gemini + LangChain) | Python |
+| [**deep-eye**](https://github.com/zakirkun/deep-eye) ⭐ 1.4k | Multi-provider AI scanning engine (OpenAI, Claude, Grok, Ollama) with modular testing pipeline | Python |
+| [**ice-tea**](https://github.com/zakirkun/ice-tea) | Static code analysis (SAST) engine written in Go | Go |
+| [**saber-ai**](https://github.com/zakirkun/saber-ai) | Autonomous automation platform built around AI agents | Python |
 
 ## 🛠️ Tech Stack
 
